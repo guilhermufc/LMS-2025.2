@@ -1,0 +1,47 @@
+# Arquivos temporários e de backup
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Arquivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos de sistema
+*.log
+*.pid
+*.seed
+*.coverage
+
+# Diretórios temporários
+/tmp/
+temp/
+
+# Arquivos de configuração local
+config.local.*
+.env.local
+
+# Arquivos compilados (caso adicione código executável)
+*.pyc
+__pycache__/
+*.class
+*.jar
+*.exe
+
+# Dependências (caso adicione projetos)
+node_modules/
+venv/
+env/
+.venv/
+
+# Arquivos de backup de notebooks (versões antigas)
+notebooks/**/*.bak
+notebooks/**/*~
+
+# Arquivos específicos do usuário
+notas-pessoais.md
+rascunhos/
